@@ -1,5 +1,5 @@
 ## Crawler 5.0.3
-This document contains information about Crawler 5.0.3 which was released on March 10th, 2016.
+Crawler 5.0.3 was released on March 10th, 2016.
 
 ### Changes
     2016-03-10  3456403               [RELEASE] Release of crawler 5.0.3
