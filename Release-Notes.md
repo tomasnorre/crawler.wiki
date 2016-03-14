@@ -1,6 +1,7 @@
-## Release Notes
+## Release Notes for Crawler 5.0.3
+This document contains information about Crawler 5.0.3 which was released on March 10th, 2016.
 
-### Release Notes for Crawler 5.0.3
+### Changes
     2016-03-10  3456403               [RELEASE] Release of crawler 5.0.3
     2016-10-03  6b6c01e  #25          [TASK] Split Unit and Functional tests
     2016-02-15  9ab4149               [TASK] Update Travis script to be prepared for TYPO3 7 LTS compatibility update later
