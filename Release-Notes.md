@@ -1,6 +1,8 @@
 ## Crawler 5.0.4-dev
 
 ### Changes
+    2016-03-18  
+    2016-03-18  97d249c  #74          [TASK] Replace deprecated parameter
     2016-03-18  206ae2c               Revert "[TASK] config.absRefPrefix not respected by tx_crawler_lib::getFrontendBasePath()"
     2016-03-16  9d9fe40  #30          [TASK] Re-enable Workspace after Core Issue #70052 fixed
     2016-03-16  c7c0275               [TASK] Improve configuration record documentation
