@@ -1,5 +1,5 @@
 ## Crawler 5.0.4
-Crawler 5.0.3 was released on March 18th, 2016.
+Crawler 5.0.4 was released on March 18th, 2016.
 
 ### Changes
     2016-03-18  6732258               [RELEASE] Release of crawler 5.0.4
