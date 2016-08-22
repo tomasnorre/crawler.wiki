@@ -1,4 +1,4 @@
-## Updating crawler extension to v5.0.5 - "No TypoScript template found!"
+### Updating crawler extension to v5.0.5 - "No TypoScript template found!"
 
 If getting the error: No TypoScript template found! in BE module WEB -> Info -> Some page
 
