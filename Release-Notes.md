@@ -1,12 +1,34 @@
 ## Unreleased
-The current development version is 5.0.5-dev
+The current development version is 5.0.7-dev
+
+## Crawler 5.0.6
+Crawler 5.0.6 was released on August 22nd, 2016.
 
 ### Changes
+    2016-08-22  553d2c0  [RELEASE] Release of crawler 5.0.6
+    2016-08-22  d356490  Revert "Merge pull request #104 from AOEpeople/feature/remove-curl"
+    2016-08-15  70dcf0a  #107 Fixes deprecated notices (#108)
+    2016-08-15  bba5082  [TASK] Set version to 5.0.6-dev
+
+## Crawler 5.0.5
+Crawler 5.0.5 was released on August 15th, 2016.
+
+### Changes
+    2016-08-15  eb8c67a  [RELEASE] Release of crawler 5.0.5
+    2016-07-21  bfc23a1  [FEATURE] Remove option to request pages by HTTP/HTTPS
+    2016-07-21  9d81c7d  [FEATURE] Remove option to follow redirects
+    2016-07-19  fd2c9e0  [FEATURE] Introduce backend utility class to clean up ext_tables.php
+    2016-07-19  9417ff5  [TASK] Remove obsolete validator class (#101)
+    2016-07-19  dacb06d  [BUGFIX] Remove dependency for workspaces (#97)
+    2016-07-12  65bff6f  replace deprecated function call in TCA file, add renderType for select fields (#96)
+    2016-06-28  43b353a  [BUGFIX] Crawler context menu throws fatal error
+    2016-03-17  e574a3a  [TASK] Deleting old tx_crawler_processes entries ends up in slow query
     2016-03-24  900f53a  [BUGFIX] Fix broken displayCond
     2016-03-24  2957404  Revert "[TASK] Re-enable Workspace after Core Issue #70052 fixed"
     2016-03-23  8a15cb6  [TASK] Missing "hide"/"disable" field in the configuration record form
     2016-03-10  995b96f  [TASK] config.absRefPrefix not respected by tx_crawler_lib::getFrontendBasePath()
     2016-03-18  8046f87  [TASK] Set version to 5.0.5-dev
+    2016-03-17  485625f  [TASK] Remove "Add Process"-button when no more queue-item can be assigned
 
 ## Crawler 5.0.4
 Crawler 5.0.4 was released on March 18th, 2016.
