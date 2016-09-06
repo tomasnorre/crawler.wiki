@@ -1,5 +1,16 @@
 ## Unreleased
-The current development version is 5.0.7-dev
+The current development version is 5.0.8-dev
+
+## Crawler 5.0.7
+Crawler 5.0.7 was released on September 6th, 2016.
+
+### Changes
+    2016-09-06  782203b  [RELEASE] Release of crawler 5.0.7
+    2016-09-06  85f66be  [FEATURE] Adjust autoload configuration for TYPO3 7+ (#117)
+    2016-09-06  af1c390  [TASK] Update exception for "no typoscript template found" (#114)
+    2016-08-29  ab680b1  remove deprecated API call (#112)
+    2016-08-26  06341c9  [TASK] Adjust composer psr-4 autoloading - fixes issue #115
+    2016-08-22  0cc94a8  [TASK] Set version to 5.0.7-dev
 
 ## Crawler 5.0.6
 Crawler 5.0.6 was released on August 22nd, 2016.
