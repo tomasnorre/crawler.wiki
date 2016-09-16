@@ -1,5 +1,13 @@
 ## Unreleased
-The current development version is 5.0.9-dev
+The current development version is 5.0.10-dev
+
+## Crawler 5.0.9
+Crawler 5.0.9 was released on September 16th, 2016.
+
+### Changes
+    2016-09-16  35db658  [RELEASE] Release of crawler 5.0.9
+    2016-09-16  650b1de  [BUGFIX] Switch to PHP 5.3 compatible array syntax
+    2016-09-16  59f2324  [TASK] Set version to 5.0.9-dev
 
 ## Crawler 5.0.8
 Crawler 5.0.8 was released on September 16th, 2016.
