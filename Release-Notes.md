@@ -1,5 +1,15 @@
 ## Unreleased
-The current development version is 5.0.8-dev
+The current development version is 5.0.9-dev
+
+## Crawler 5.0.8
+Crawler 5.0.8 was released on September 16th, 2016.
+
+### Changes
+    2016-09-16  3cf9827  [RELEASE] Release of crawler 5.0.8
+    2016-09-16  b75c8fa  [FEATURE] Emit signals before/after a queue item is processed
+    2016-09-08  3cb78df  [TASK] Update README.md
+    2016-07-25  046687f  [TASK] Add scheduler task for process cleanup hook
+    2016-09-06  85e3a15  [TASK] Set version to 5.0.8-dev
 
 ## Crawler 5.0.7
 Crawler 5.0.7 was released on September 6th, 2016.
