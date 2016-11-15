@@ -1,5 +1,19 @@
 ## Unreleased
-The current development version is 5.0.10-dev
+The current development version is 5.2.0-dev
+
+## Crawler 5.1.0
+Crawler 5.1.0 was released on November 15th, 2016.
+
+### Changes
+    2016-11-08  28961a0  [FEATURE] Remove assignment of queue items to process if process gets killed by cleanup hook
+    2016-11-13  4d82941  [FEATURE] Adjust namespace of ProcessCleanupTask (#138)
+    2016-11-08  714a222  [CLEANUP] Streamline ext_emconf.php and ext_localconf.php
+    2016-11-04  c60a944  [TASK] Convert locallang_db.xml to xlf Resolves #134
+    2016-09-21  bd9b25b  [TASK] Auto detect TypoScript Template
+    2016-09-10  273b69b  Moving hooks to Classes/Hooks and create utilities for Hooks and Scheduler tasks
+    2016-09-08  ae283c2  [TASK] Move "scheduler"-classes into "Classes/Tasks"
+    2016-09-16  2a43a0a  [TASK] Set version to 5.0.10-dev
+
 
 ## Crawler 5.0.9
 Crawler 5.0.9 was released on September 16th, 2016.
