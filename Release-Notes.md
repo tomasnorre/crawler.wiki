@@ -1,6 +1,21 @@
 ## Unreleased
 The current development version is 5.2.0-dev
 
+## Crawler 5.1.3
+Crawler 5.1.3 was released on July 21st, 2017.
+
+### Changes
+    [RELEASE] Release of crawler 5.1.3
+    [TASK] Added Cache to TypoScriptUtility
+
+## Crawler 5.1.2
+Crawler 5.1.2 was released on November 24th, 2016.
+
+### Changes
+    [RELEASE] Release of crawler 5.1.2
+    [BUGFIX] Scheduler Tasks broken after upgrade to 5.1.1 (composer) (#154)
+    [BUGFIX] Fixed incorrect class name in ClassAliasMap (#153)
+
 ## Crawler 5.1.1
 Crawler 5.1.1 was released on November 21th, 2016.
 
